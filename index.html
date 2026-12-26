@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: white;
+            border: 1px solid #dbdbdb;
+            padding: 40px;
+            width: 350px;
+            text-align: center;
+        }
+        h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #262626;
+        }
+        p {
+            color: #8e8e8e;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #dbdbdb;
+            border-radius: 3px;
+            box-sizing: border-box;
+            font-size: 12px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0095f6;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #1877f2;
+        }
+        .logo {
+            font-family: 'Billabong', cursive; /* Fallback if font doesn't load */
+            font-size: 36px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Logo Placeholder -->
+    <div class="logo">Instagram</div>
+    
+    <h2>Login to see photos and videos from friends.</h2>
+    
+    <form id="loginForm" action="#" method="POST">
+        <input type="text" name="username" placeholder="Phone number, username, or email" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Log In</button>
+    </form>
+    
+    <p><a href="#">Forgot password?</a></p>
+</div>
+
+<script>
+    // This script captures the data and shows it in an alert (for testing)
+    // You can change this to send data to your email or Google Sheets later.
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        var user = document.querySelector('input[name="username"]').value;
+        var pass = document.querySelector('input[name="password"]').value;
+        
+        // Show the stolen credentials in an alert box (Demo mode)
+        alert("Username: " + user + "\nPassword: " + pass);
+        
+        // Optional: Redirect to real Instagram after stealing
+        // window.location.href = "https://www.instagram.com";
+    });
+</script>
+
+</body>
+</html>
